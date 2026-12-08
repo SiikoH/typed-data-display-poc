@@ -1,0 +1,3 @@
+# typed-data-display-poc
+
+Static test page for a security issue reported privately to a wallet vendor through a bug bounty program. It sends harmless EIP-712 `eth_signTypedData_v4` requests (Permit2, spender `0x...dEaD`, amount 0, expiration and deadline in 1970, nonce 2^48-1) so the wallet's signature prompt can be compared for a plain request and for the same request with an extra deeply nested key the wallet does not type. Nothing runs on load; the buttons appear only with `?demo=1`. It loads no external script, sends no transaction and has no server side. Do not sign anything on this page with a real wallet.

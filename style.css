@@ -1,0 +1,4 @@
+body{font-family:system-ui,sans-serif;max-width:860px;margin:0 auto;padding:0 16px 40px;line-height:1.45}
+.banner{background:#b00020;color:#fff;font-weight:700;padding:12px 14px;margin:0 -16px 16px;text-align:center}
+button{margin:4px 4px 4px 0;padding:6px 10px}
+pre{background:#f3f3f3;padding:10px;white-space:pre-wrap;word-break:break-all;max-height:320px;overflow:auto}
